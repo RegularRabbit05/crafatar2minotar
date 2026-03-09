@@ -1,0 +1,3 @@
+/avatars/:uuid https://minotar.net/avatar/:uuid 301
+/renders/body/:uuid https://minotar.net/body/:uuid 301
+/ https://github.com/RegularRabbit05/crafatar2minotar 302
